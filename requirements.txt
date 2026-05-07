@@ -1,0 +1,10 @@
+aiohttp
+trafilatura
+langgraph
+google-genai
+python-dotenv
+fastapi
+uvicorn
+pytesseract
+Pillow
+python-multipart
